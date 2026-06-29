@@ -1,0 +1,58 @@
+canonical_identifier: bkk:krp/KR3ea059/jc/v1
+canonical_location: https://kanripo.org/bkk/KR3ea059/jc/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 難經經釋
+  identifiers:
+    krp: KR3ea059
+  tags:
+    kr-categories: KR3ea
+    tls-dates: dat04210
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ea059.xml
+  edition:
+    short: jc
+assets:
+  parts:
+  - {seq: 0, filename: KR3ea059_000-jc.yaml, hash: 'sha256:8db383d24f34a3949a8f47550556f2add852967f07597d9f6e89ae25c70399d3'}
+  - {seq: 1, filename: KR3ea059_001-jc.yaml, hash: 'sha256:6105437d6b160cbbb9da7bd5a7c2d1f363a0b91d8e3ecdd062a572fedf0705f8'}
+  - {seq: 3, filename: KR3ea059_003-jc.yaml, hash: 'sha256:212ae8554f4b48ff32e55dba26d99253999c104f14097b15f7fa4e43eb15e90f'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3ea059_000-jc.markers.yaml, hash: 'sha256:77a342854140ab68f515b4e02bd52eec500e195b06be0d81107faee0b4b5830c'}
+  - {seq: 1, role: markers, filename: assets/KR3ea059_001-jc.markers.yaml, hash: 'sha256:03a8aaa4b35f77fad203411a47d84892722a25208bae99822b1c124a0a224297'}
+  - {seq: 3, role: markers, filename: assets/KR3ea059_003-jc.markers.yaml, hash: 'sha256:174bfa30faf42e8b925247947210932aca1579d2d4e8fecf76ac9d929d05dc8a'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3ea059_jc_000-d2.h1s1
+    span:
+    - body
+    - 0
+    - 639
+  label: 敘
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3ea059_jc_001-d3.h1s1
+    span:
+    - body
+    - 0
+    - 12068
+  label: 卷上
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3ea059_jc_003-d4.h1s1
+    span:
+    - body
+    - 0
+    - 15978
+  label: 卷下
+  type: section
+  level: 1
+hash: sha256:1ce2d43a2567eb4949e1ac3b09fb540d23124d1b8e7990b5333ce0c9e85c81c0
